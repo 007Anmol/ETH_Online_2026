@@ -1,8 +1,8 @@
-# VeriChain | What happens between two scans?
+# Pramaan | What happens between two scans?
 
 Say a shipment gets scanned in Mumbai and 10 minutes later in Delhi. I'd probably double check the scans before paying anyone.
 
-This is the part of VeriChain where we tried getting the app to do that too.
+This is the part of Pramaan where we tried getting the app to do that too.
 
 ## Follow one shipment
 

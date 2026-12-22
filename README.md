@@ -1,4 +1,4 @@
-# VeriChain | Did it actually go through on Hedera?
+# Pramaan | Did it actually go through on Hedera?
 
 It's quite easy to show a success message on a screen. We wanted to be able to open the transaction and check what actually happened when we created a batch or linked a tag.
 

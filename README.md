@@ -1,6 +1,6 @@
-# VeriChain | The landing page
+# Pramaan | The landing page
 
-Saachi, Snigdha, Varad, Harsheel and I built VeriChain at ETHOnline 2026.
+Saachi, Snigdha, Varad, Harsheel and I built Pramaan at ETHOnline 2026.
 
 Try explaining NFC tags, supply chains and escrow to someone who just wants to know if the sneakers they bought are real.
 

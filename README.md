@@ -1,4 +1,4 @@
-# VeriChain | Giving each product an identity
+# Pramaan | Giving each product an identity
 
 Say a manufacturer makes 500 pairs of the exact same shoe. Knowing which batch they came from is useful, but how do you tell one pair from the other?
 

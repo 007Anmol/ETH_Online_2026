@@ -1,4 +1,4 @@
-# VeriChain | Try tapping the same tag twice
+# Pramaan | Try tapping the same tag twice
 
 You can actually try this part without having an NFC tag lying around. We built a simulator for it.
 

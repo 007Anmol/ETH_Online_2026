@@ -1,4 +1,4 @@
-# VeriChain | The first version of the resale flow
+# Pramaan | The first version of the resale flow
 
 We'd spent quite a bit of time figuring out how a product gets to you. What happens when you decide to sell it to someone else?
 

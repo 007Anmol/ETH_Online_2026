@@ -1,22 +1,21 @@
-# VeriChain
+# VeriChain | The first version of the resale flow
 
-Physical product → NFC tag → on-chain identity (Hedera testnet).
+We'd spent quite a bit of time figuring out how a product gets to you. What happens when you decide to sell it to someone else?
 
-## Who owns what
+This is where we put together the screens for that. You can go through your products, transfer one to a friend, put it up for sale or report an issue.
 
-| Team | App (source of screens) | Chain | Types |
-|---|---|---|---|
-| **1 identity** | `frontend/lib/manufacturing`, `frontend/lib/nfc`, `frontend/app/api/batches`, `frontend/app/api/nfc` | `contracts/src/VeriChainRegistry.sol`, `services/hedera` | `packages/shared/types/manufacturing.ts`, `nfc.ts` |
-| **2 supply chain** | later | `VeriChainHook.sol` | `supply-chain.ts` |
-| **3 ownership / escrow** | later | `VeriChainEscrow.sol`, `services/hedera/src/payments.ts` | `ownership.ts` |
+## Trying the screens
 
-## Run the app
-
-```bash
+```sh
 cd frontend
-cp .env.example .env.local   # add Supabase + Hedera operator
 npm install
 npm run dev
 ```
 
-Hedera operator keys stay in `.env.local` (gitignored). Never `NEXT_PUBLIC_`.
+Start at [My products](http://localhost:3000/consumer/products), pick an item and try listing it. Then open the [marketplace](http://localhost:3000/consumer/marketplace) to see the buyer's side.
+
+There's a slightly confusing bit with the branch names. This one has the [ownership NFT](contracts/src/VeriChainConsumerNFT.sol) and [marketplace contract](contracts/src/VeriChainMarketplace.sol), but the screens here also use [mock providers](frontend/lib/consumer/mock). Seeing a sale in the UI alone doesn't mean anything moved on Hedera.
+
+For the demo where you actually connect two wallets, buy the product and withdraw the proceeds on testnet, head to [consumer_frontend](https://github.com/007Anmol/ETH_Online_2026/tree/consumer_frontend).
+
+The [API notes](frontend/CONSUMER_API_PLAN.md) cover how we planned to connect the screens to the backend.

@@ -1,6 +1,6 @@
-# VeriChain | Building the landing page
+# Pramaan | Building the landing page
 
-If you're looking for the frontend and wondering where all the dashboards went, fair enough. This branch is just the page we used to introduce VeriChain.
+If you're looking for the frontend and wondering where all the dashboards went, fair enough. This branch is just the page we used to introduce Pramaan.
 
 ## Running it locally
 

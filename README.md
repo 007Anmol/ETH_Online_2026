@@ -1,6 +1,6 @@
-# VeriChain | Who gets to link a tag?
+# Pramaan | Who gets to link a tag?
 
-Say two manufacturers use VeriChain. If I log in as one of them, I should only be able to link tags to my own products. And if someone sends the exact same tap twice, the second one shouldn't go through.
+Say two manufacturers use Pramaan. If I log in as one of them, I should only be able to link tags to my own products. And if someone sends the exact same tap twice, the second one shouldn't go through.
 
 Those are the two things I'd try on this branch.
 

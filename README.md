@@ -1,8 +1,8 @@
-# VeriChain | What if I want to sell my sneakers?
+# Pramaan | What if I want to sell my sneakers?
 
 Say I bought a pair a year ago and now you want to buy them off me. I can send you a screenshot of the receipt, but you'd probably want to check a few things for yourself.
 
-This is the part of VeriChain we built for the person on the other side of that conversation.
+This is the part of Pramaan we built for the person on the other side of that conversation.
 
 ## The two wallet demo
 

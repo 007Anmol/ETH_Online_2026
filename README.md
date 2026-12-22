@@ -1,6 +1,6 @@
-# VeriChain
+# Pramaan
 
-Saachi, Snigdha, Varad, Harsheel and I built VeriChain at ETHOnline 2026.
+Saachi, Snigdha, Varad, Harsheel and I built Pramaan at ETHOnline 2026.
 
 Say you buy a pair of sneakers, scan the QR code on the box and it says they're authentic. What's stopping someone from printing that very same QR code and sticking it on another box?
 
